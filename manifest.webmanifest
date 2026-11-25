@@ -1,0 +1,10 @@
+{
+  "name": "iKreisel – Gebraucht kaufen. Besser nutzen.",
+  "short_name": "iKreisel",
+  "description": "Privater Marktplatz für gebrauchte iPhones mit iGarage-Services.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfcf9",
+  "theme_color": "#183b30"
+}
