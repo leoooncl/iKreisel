@@ -24,9 +24,69 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .demo-note{display:flex;align-items:center;gap:12px;margin:12px 0 16px;color:#142653;font-size:13px}.demo-note b{background:#c9f36a;padding:7px 10px;border-radius:8px}.demo-note span{color:#697386;font-size:12px}
 .demo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px}.demo-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.demo-photo{height:185px;position:relative;display:grid;place-items:center;overflow:hidden}.demo-one{background:linear-gradient(135deg,#e7eaf0,#cbd3df)}.demo-two{background:linear-gradient(135deg,#e6f0ed,#c8ded6)}.demo-three{background:linear-gradient(135deg,#eee9f5,#d6c9e6)}.demo-phone{height:135px;width:70px;border:5px solid #27313d;border-radius:17px;background:linear-gradient(145deg,#aebbc9,#546477);box-shadow:12px 15px 25px #18264b33;transform:rotate(-9deg);position:relative}.demo-phone:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:25px;height:7px;border-radius:8px;background:#1a2531}.demo-phone:after{content:"";position:absolute;top:19px;left:8px;width:19px;height:19px;border-radius:6px;background:#263444;box-shadow:25px 0 0 -2px #263444,0 25px 0 -2px #263444}.demo-phone.broken:after{background:linear-gradient(135deg,transparent 45%,#fff 46%,#fff 49%,transparent 50%),#263444;box-shadow:25px 0 0 -2px #263444,0 25px 0 -2px #263444}.demo-product-img{width:100%;height:100%;object-fit:contain;padding:12px;mix-blend-mode:multiply}.demo-tag{position:absolute;top:12px;left:12px;background:#c9f36a;color:#142653;padding:6px 9px;border-radius:7px;font-size:9px;font-weight:900;letter-spacing:.7px}.demo-info{padding:16px}.demo-info small{color:#697386;font-size:11px}.demo-info h3{font:800 15px Manrope;margin:8px 0 12px}.demo-meta{display:flex;justify-content:space-between;color:#697386;font-size:11px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}.demo-info strong{font:800 21px Manrope;color:#142653}
 @media(max-width:700px){.demo-grid{grid-template-columns:1fr}.demo-photo{height:170px}.demo-note{align-items:flex-start;flex-direction:column;gap:6px}}
+</style><style id="ikreisel-dark-theme">
+/* iKreisel dark identity: violet / orange / navy */
+:root{--ink:#f4f3fb;--blue:#6d35d7;--green:#17142b;--lime:#ff8a24;--paper:#080d1b;--white:#111a2c;--muted:#a5adc2;--line:#273149;--soft:#211b39;--shadow:0 18px 55px #0005}
+html{background:#080d1b;scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 50% -20%,#1b2140 0%,#080d1b 55%);color:#f4f3fb;overflow-x:hidden}
+header{background:#080d1be8;border-color:#26304a}
+.brand{color:#fff}.mark{background:transparent;border-radius:0}
+.nav button{color:#b9c1d5}.nav button.active,.nav button:hover{background:#211b39;color:#ff9a42}.nav .nav-cta{background:linear-gradient(120deg,#ff7a24,#ffb12b);color:#151323}
+.hero{background:linear-gradient(135deg,#17142b,#20284a 70%,#102b3b);border:1px solid #ffffff12}
+.hero p{color:#c3c9d8}.hero h1 span{color:#ff9a42}
+.primary{background:linear-gradient(120deg,#ff7a24,#ffb12b);color:#171323}.secondary{background:#ffffff12;border-color:#ffffff30}
+.solid{background:linear-gradient(120deg,#ff7a24,#ffb12b);color:#171323}.pale{background:#211b39;color:#f2eaff}
+.trustitem,.value,.empty,.form-wrap,.service,.demo-card,.detail-panel{background:#111a2c;border-color:#29334d;color:#f4f3fb;box-shadow:0 16px 48px #0003}
+.trusticon,.empty-symbol{background:#211b39;color:#ff9a42}
+.trustitem small,.section p,.intro p,.value p,.service p,.empty p,.notice{color:#a5adc2}
+.eyebrow,.home-kicker{color:#ffad67}
+.home-kicker{background:#211b39}
+.home-choice h1{color:#f7f5ff}.home-choice h1 span{color:#ff963d}.home-choice>p{color:#aeb6ca}
+.choice-card{background:#111a2c;color:#f4f3fb;border-color:#29334d;box-shadow:0 16px 48px #0004}
+.choice-card.buy{background:linear-gradient(135deg,#211b39,#39215c);border-color:#51327a}
+.choice-card.sell{background:linear-gradient(135deg,#ff7a24,#ffb12b);color:#171323;border-color:#ff8a24}
+.choice-card.secondary-choice{background:#111a2c;color:#f4f3fb;border-color:#29334d}
+.choice-card.secondary-choice p{color:#a5adc2}.choice-card.secondary-choice .choice-icon,.choice-card.secondary-choice .go-arrow{color:#ff9a42}
+.choice-card .choice-icon,.choice-card .go-arrow{color:#ffb12b}
+.instant-banner{background:linear-gradient(110deg,#211b39,#142a3b);border:1px solid #ffffff18;box-shadow:0 18px 45px #0004}
+.instant-kicker{color:#ffad67}.instant-action strong{color:#ff9a42}.instant-action small,.instant-banner p{color:#c2c9d9}.instant-btn{background:linear-gradient(120deg,#ff7a24,#ffb12b);color:#171323}
+.demo-note{color:#f4f3fb}.demo-note b,.demo-tag,.detail-tag{background:#ff9a42;color:#171323}
+.demo-one,.demo-two,.demo-three{background:linear-gradient(135deg,#1c2940,#25203e)}
+.demo-info small,.demo-meta{color:#a5adc2}.demo-info strong,.demo-info .open-detail,.detail-price{color:#ff9a42}
+.demo-info h3{color:#f4f3fb}.demo-info{background:#111a2c}
+.demo-product-img{mix-blend-mode:normal}
+.intro h1,.section h2,.form-step h2,.service h3,.value h3{color:#f4f3fb}
+.control,.field input,.field select,.field textarea{background:#0b1222;border-color:#303b56;color:#f4f3fb}
+.control::placeholder,.field input::placeholder,.field textarea::placeholder{color:#77839d}
+.control:focus,.field input:focus,.field select:focus,.field textarea:focus{border-color:#ff963d;box-shadow:0 0 0 3px #ff963d22}
+.choice{background:#0b1222;border-color:#303b56;color:#f4f3fb}.choice small{color:#a5adc2}.choice.selected{border-color:#ff963d;background:#211b39}
+.upload{background:#0b1222;border-color:#5a4a69}.summary{background:#17142b;border-color:#303b56;color:#f4f3fb}
+.checkline{color:#b9c1d5}.progress span{background:#303b56}.progress span.done{background:#ff963d}
+.formnav{border-color:#303b56}.step-meta{color:#a5adc2}
+.service[style*="background:#142653"]{background:#17142b!important}
+.detail-close{background:#211b39;color:#ffad67}.detail-specs{background:#0b1222;color:#d9deeb}
+footer{border-color:#29334d;color:#8994ad}
+.toast{background:#ff8a24;color:#171323}
+.service[style*="background:#eef2ff"]{background:#17142b!important;border-color:#3a3155!important}
+@media(max-width:760px){.hero{background:linear-gradient(135deg,#17142b,#20284a 70%,#102b3b)}}
 </style></head>
 <body>
-<header><div class="shell head"><a class="brand" href="#" onclick="go('home');return false"><span class="mark"><svg viewBox="0 0 44 44" width="32" height="32" aria-hidden="true"><path d="M22 15.5v17" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="22" cy="8" r="3.5" fill="#c9f36a"/><path d="M22 1.8a17.2 17.2 0 1 1-15.1 9" fill="none" stroke="#c9f36a" stroke-width="2.8" stroke-linecap="round"/><path d="M3.7 7.2 7 11.5l5.1-1.1" fill="none" stroke="#c9f36a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>iKreisel</a><nav class="nav"><button data-page="market">Kaufen</button><button class="nav-cta" data-page="sell">Verkaufen</button></nav></div></header>
+<style id="ikreisel-motion">
+#introSplash{position:fixed;inset:0;z-index:1000;background:radial-gradient(circle at 50% 45%,#20203e,#080d1b 68%);display:grid;place-items:center;pointer-events:none;animation:splashExit 1s 2.15s cubic-bezier(.7,0,.2,1) forwards}
+#introSplash svg{width:min(54vw,330px);height:auto;filter:drop-shadow(0 22px 50px #0009);animation:swirlArrival 2.25s cubic-bezier(.2,.8,.2,1) forwards}
+#introSplash .splash-word{position:absolute;top:calc(50% + 190px);font:800 22px Manrope;letter-spacing:-.7px;color:#fff;opacity:0;animation:wordReveal .65s 1.05s ease forwards}
+@keyframes swirlArrival{0%{transform:scale(.18) rotate(-210deg);opacity:0;filter:blur(12px)}35%{transform:scale(1.08) rotate(25deg);opacity:1;filter:blur(0)}65%{transform:scale(1) rotate(0)}100%{transform:translateY(-13vh) scale(.92) rotate(0);opacity:1}}
+@keyframes wordReveal{to{opacity:1;transform:translateY(-5px)}}
+@keyframes splashExit{to{opacity:0;visibility:hidden}}
+#ambientBlobs{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.ambient-blob{position:absolute;border-radius:48% 52% 60% 40%;filter:blur(1px);opacity:.11;will-change:transform}
+.ambient-blob.one{width:230px;height:230px;left:-100px;top:22vh;background:radial-gradient(circle at 35% 35%,#ffb12b,#ff5d35 65%,transparent 70%)}
+.ambient-blob.two{width:300px;height:300px;right:-145px;top:75vh;background:radial-gradient(circle at 35% 35%,#a34cff,#5123a5 65%,transparent 70%)}
+.ambient-blob.three{width:170px;height:170px;left:15%;top:145vh;background:radial-gradient(circle at 35% 35%,#ff9b4a,#ff5d35 65%,transparent 70%)}
+body>*:not(#introSplash):not(#ambientBlobs){position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){#introSplash,#introSplash svg,#introSplash .splash-word{animation:none!important;opacity:0!important;visibility:hidden!important}.ambient-blob{display:none}}
+</style><div id="ambientBlobs" aria-hidden="true"><span class="ambient-blob one"></span><span class="ambient-blob two"></span><span class="ambient-blob three"></span></div><div id="introSplash" aria-hidden="true"><svg viewBox="0 0 320 320"><defs><linearGradient id="introCoral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc15a"/><stop offset=".45" stop-color="#ff7a24"/><stop offset="1" stop-color="#e94742"/></linearGradient><linearGradient id="introViolet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b35cff"/><stop offset=".55" stop-color="#7736d0"/><stop offset="1" stop-color="#35156f"/></linearGradient></defs><g><path d="M72 112C89 45 183 24 236 77c35 35 29 91-8 119-36 27-83 12-89-25-4-24 13-43 35-43 18 0 31 12 33 28 11-33-14-67-52-67-32 0-55 23-66 53-13 36-2 71 24 91C57 219 49 158 72 112Z" fill="url(#introViolet)"/><path d="M248 207C231 274 137 295 84 242c-35-35-29-91 8-119 36-27 83-12 89 25 4 24-13 43-35 43-18 0-31-12-33-28-11 33 14 67 52 67 32 0 55-23 66-53 13-36 2-71-24-91 56 14 64 75 41 121Z" fill="url(#introCoral)"/><circle cx="160" cy="112" r="17" fill="#ff8a24"/><rect x="142" y="143" width="36" height="92" rx="18" fill="#ff8a24"/></g><circle cx="49" cy="89" r="9" fill="#ff9b4a"/><circle cx="271" cy="216" r="8" fill="#8b49dd"/><circle cx="82" cy="266" r="6" fill="#ff7a24"/></svg><div class="splash-word">iKreisel</div></div>
+<header><div class="shell head"><a class="brand" href="#" onclick="go('home');return false"><span class="mark"><svg class="brand-swirl" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><defs><linearGradient id="swA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb12b"/><stop offset="1" stop-color="#ff5d35"/></linearGradient><linearGradient id="swB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a34cff"/><stop offset="1" stop-color="#5123a5"/></linearGradient></defs><path d="M11 23C17 6 42 3 53 18c6 8 3 20-5 25-8 5-18 1-19-7-1-6 4-10 9-10 4 0 7 2 8 5 1-8-7-15-16-13-7 1-11 7-13 13-2 7 0 13 5 17C7 43 5 31 11 23Z" fill="url(#swB)"/><path d="M53 41C47 58 22 61 11 46c-6-8-3-20 5-25 8-5 18-1 19 7 1 6-4 10-9 10-4 0-7-2-8-5-1 8 7 15 16 13 7-1 11-7 13-13 2-7 0-13-5-17 15 5 17 17 11 25Z" fill="url(#swA)"/><circle cx="32" cy="23" r="3.4" fill="#ff9a42"/><rect x="28.5" y="29" width="7" height="17" rx="3.5" fill="#ff9a42"/></svg></span>iKreisel</a><nav class="nav"><button data-page="market">Kaufen</button><button class="nav-cta" data-page="sell">Verkaufen</button></nav></div></header>
 <main class="shell">
 <section class="page active" id="home">
 <style>
@@ -87,4 +147,6 @@ document.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{document.querySel
 document.querySelector('#photos').onchange=e=>{const p=document.querySelector('#preview');p.innerHTML='';[...e.target.files].slice(0,8).forEach(f=>{const img=document.createElement('img');img.src=URL.createObjectURL(f);p.append(img)})};
 function makeSummary(){const d=Object.fromEntries(new FormData(document.querySelector('#listingForm')));const labels={model:'Modell',storage:'Speicher',color:'Farbe',condition:'Zustand',battery:'Akku',function:'Funktion',repairs:'Reparaturen',price:'Preis',city:'Standort',title:'Titel'};document.querySelector('#summary').innerHTML=Object.entries(labels).map(([k,l])=>'<b>'+l+':</b> '+(d[k]||'–')).join('<br>')+'<br><b>Fotos:</b> '+document.querySelector('#photos').files.length+' ausgewählt'}
 function toast(t){const x=document.querySelector('#toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2800)}
+
+const blobs=[...document.querySelectorAll('.ambient-blob')];let scrollTick=false;function moveBlobs(){const y=window.scrollY;blobs.forEach((b,i)=>{const factor=[-.12,.18,-.22][i];b.style.transform='translate3d(0,'+(y*factor)+'px,0) rotate('+(y*.025*(i+1))+'deg)' });scrollTick=false}window.addEventListener('scroll',()=>{if(!scrollTick){requestAnimationFrame(moveBlobs);scrollTick=true}},{passive:true});moveBlobs();
 </script></body></html>
